@@ -16,7 +16,7 @@
                     <h3 class="mb-0">Nouveau Post</h3>
                 </div>
                 <div class="card-body">
-                    {{ form_start(form, {'attr': {'novalidate': 'novalidate'}}) }}
+                    {{ form_start(form, {'attr': {'class': 'needs-validation'}}) }}
 
                         <div class="mb-3">
                             {{ form_label(form.title, 'Titre', {'label_attr': {'class': 'form-label fw-bold'}}) }}
